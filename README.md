@@ -1,0 +1,2 @@
+# Batting-Stats-on-Different-Country-Players-in-Country
+Exploratory Data Analysis  on international cricket batting statistics using Python. Collected 23,000+ records from 7,800+ players through web scraping from ESPNcricinfo. Performed data cleaning, preprocessing, and visualization using Pandas, Matplotlib, and Seaborn to discover patterns in runs, centuries, and player performance across countries.
